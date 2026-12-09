@@ -1,7 +1,7 @@
 from pathlib import Path
 import joblib
 
-MODEL_PATH = Path(__file__).resolve().parent.parent / "fraudshield_model.pkl"
+MODEL_PATH = Path(__file__).resolve().parent / "fraudshield_model.pkl"
 
 _model = None
 
