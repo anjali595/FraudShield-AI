@@ -12,7 +12,9 @@ import {
   Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
 
-const API = '/api'
+const API = import.meta.env.VITE_API_BASE_URL
+  ? `${import.meta.env.VITE_API_BASE_URL.replace(/\/$/, '')}/api`
+  : '/api'
 const COLORS = ['#EF4444', '#10B981', '#3B82F6', '#F59E0B', '#6366F1']
 
 const initialForm = {
